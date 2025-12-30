@@ -1,0 +1,167 @@
+
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <title>S3RBIA TOOLS | Game Copier</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta name="theme-color" content="#0026ff">
+    <meta property="og:site_name" content="S3rbiaTools">
+    <meta property="og:title" content="S3rbiaTools | The #1 Free uncopylock bypass Tool!">
+    <meta property="og:description" content="The #1 Free uncopylock bypass Tool!">
+    <meta content="S3rbiaTools, game copier, game copy, copy tool" name="keywords">
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.27/dist/sweetalert2.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="/../apis/css/page.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+        
+</head>
+<body>
+    <header id="header-main">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <a class="navbar-brand" href="#">S3rbiaTools</a>
+        </nav>
+    </header>
+    <main class="main-content relative z-10">
+        <h1 class="animate-title">
+            <BLOXspan><i class="fa-solid fa-star"></i></span>
+            <b><span id="auto-type"></span></b>
+        </h1>
+        <ul class="circles" aria-hidden="true">
+            <li></li><li></li><li></li><li></li><li></li>
+            <li></li><li></li><li></li><li></li><li></li>
+        </ul>
+        <div class="animated-stars" aria-hidden="true"></div>
+        <div class="wave-animation" aria-hidden="true"></div>
+        <div class="mt-12 text-center">
+            <span class="badge-soft-success animate__animated animate__flash animate__delay-2s">Our process</span>
+            <p class="lead mt-4">Copying games has never been easier. <b>S3rbiaTools</b> has all the right tools in order to make the process a <u>breeze</u>. <i class="fa-solid fa-wind"></i></p>
+        </div>
+        <div class="cards-row mt-12">
+            <div class="card animate__animated animate__fadeInUp animate__delay-1000ms" onclick="location.href='#tools'" role="button" tabindex="0" aria-label="Follow the Setup">
+                <div class="icon">
+                    <i class="fa-regular fa-file-archive"></i>
+                </div>
+                <h4>Follow the Setup</h4>
+            </div>
+            <div class="card animate__animated animate__fadeInUp animate__delay-1100ms" onclick="location.href='#tools'" role="button" tabindex="0" aria-label="Start the Process">
+                <div class="icon">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <h4>Start the Process</h4>
+            </div>
+            <div class="card animate__animated animate__fadeInUp animate__delay-1200ms" onclick="location.href='#tools'" role="button" tabindex="0" aria-label="Enjoy Your Game">
+                <div class="icon">
+                    <i class="fa-solid fa-face-smile-beam"></i>
+                </div>
+                <h4>Enjoy Your Game</h4>
+            </div>
+        </div>
+    
+        <section id="tools" class="mt-16" aria-label="Tools and input section">
+            <div class="video-wrapper animate__animated animate__fadeInUp animate__delay-1000ms" role="region" tabindex="0" aria-label="Game demonstration video">
+                <video id="customVideo" preload="metadata" playsinline loop muted>
+                    <source src="https://bloxlab.st/videos/game.mp4" type="video/mp4">
+                    <source src="video.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-controls" aria-hidden="true">
+                    <button id="playPauseBtn" class="btn-icon" aria-label="Play/Pause video"><i class="fa-solid fa-play"></i></button>
+                    <div class="progress-bar" id="progressBar" tabindex="0" aria-label="Video progress bar" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <div class="progress-filled" id="progressFilled"></div>
+                    </div>
+                    <div class="time-display" id="timeDisplay">0:00 / 0:00</div>
+                    <button id="muteBtn" class="btn-icon" aria-label="Mute/Unmute video"><i class="fa-solid fa-volume-high"></i></button>
+                    <button id="fullscreenBtn" class="btn-icon" aria-label="Toggle fullscreen"><i class="fa-solid fa-expand"></i></button>
+                </div>
+            </div>
+            <form class="mt-8 max-w-lg mx-auto flex flex-col gap-6" onsubmit="event.preventDefault(); check();">
+                <div class="form-group">
+                    <input type="text" id="input" name="file" placeholder="Enter your Game File" required>
+                </div>
+                <input type="hidden" id="dir" name="dir" value="Main-Page">
+                <button type="submit" id="btn" class="starter" aria-label="Submit form">
+                    Submit <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </section>
+
+        <h1 class="live-feed animate__animated animate__fadeInUp animate__delay-3s mt-12 text-center text-xl font-bold" aria-live="polite" aria-atomic="true">
+            <i class="fa-solid fa-circle live-feed-icon" aria-hidden="true"></i>
+            Live Feed: <span class="red" id="red">...</span> just got copied <i class="fa-solid fa-thumbtack"></i>
+        </h1>
+
+        <section class="faq-section" aria-label="Frequently Asked Questions">
+            <h2>Questions?</h2>
+            <p class="lead text-white text-center max-w-xl mx-auto mb-8">
+                Here are the answers to some of the most common questions we hear from our appreciated users.
+            </p>
+            <div class="space-y-4 max-w-xl mx-auto">
+                <div class="faq-item" tabindex="0">
+                    <div aria-controls="faq1" aria-expanded="false" class="faq-question" id="faq1-label" role="button">
+                        Is this service safe to use?
+                        <svg class="ml-2 h-5 w-5 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                        </svg>
+                    </div>
+                    <div aria-labelledby="faq1-label" class="faq-answer max-h-0 overflow-hidden transition-all" id="faq1" role="region">
+                        <p class="p-4 text-gray-300">
+                            Our service is compatible with all games, ensuring a secure and risk-free experience. We can confidently affirm that our platform complies with all Terms of Service (ToS), guaranteeing 100% safety and adherence to their guidelines.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item" tabindex="0">
+                    <div aria-controls="faq2" aria-expanded="false" class="faq-question" id="faq2-label" role="button">
+                        Which games can I copy?
+                        <svg class="ml-2 h-5 w-5 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                        </svg>
+                    </div>
+                    <div aria-labelledby="faq2-label" class="faq-answer max-h-0 overflow-hidden transition-all" id="faq2" role="region">
+                        <p class="p-4 text-gray-300">
+                            At present, our platform allows users to copy almost all games, with the exception of a few top titles, through our automated processes. We are committed to providing enhanced capabilities for our users.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item" tabindex="0">
+                    <div aria-controls="faq3" aria-expanded="false" class="faq-question" id="faq3-label" role="button">
+                        Does the bot use the client?
+                        <svg class="ml-2 h-5 w-5 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                        </svg>
+                    </div>
+                    <div aria-labelledby="faq3-label" class="faq-answer max-h-0 overflow-hidden transition-all" id="faq3" role="region">
+                        <p class="p-4 text-gray-300">
+                            S3rbiaTools does not wrap the client, it just mimics its network implementation. It uses the publicly available Application Programming Interface to achieve fast results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+    <footer class="footer mt-16">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="footer-left text-sm">
+                © 2025 All rights reserved, we are <strong>not</strong> affiliated with roblox.
+            </div>
+            <div class="footer-right flex items-center gap-6">
+                <a href="#" class="text-white hover:underline">Changelog</a>
+                <a href="#" title="Discord" aria-label="Discord" class="text-white hover:underline">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" class="w-6 h-6 fill-current"><path d="M524.5 69.84a1.5 1.5 0 00-.764-.7A485.1 485.1 0 00404.1 32.03a1.816 1.816 0 00-1.923 .91 337.5 337.5 0 00-14.9 30.6 447.8 447.8 0 00-134.4 0 309.5 309.5 0 00-14.9-30.6 1.89 1.89 0 00-1.924-.91A483.7 483.7 0 00116.3 69.14a1.712 1.712 0 00-.788 .678A418.7 418.7 0 0032.05 410.9a1.6 1.6 0 00.76 1.94 486 486 0 00136.2 49.69a1.6 1.6 0 002.17-.49 413.5 413.5 0 0039.15-53.8 1.6 1.6 0 00-.42-1.94l-3.68-3.12a1.6 1.6 0 01.42-2.59A365.6 365.6 0 01235.4 345a1.6 1.6 0 01.42 2.59l3.68 3.12a1.6 1.6 0 00.42 1.94 413.6 413.6 0 0039.15 53.8 1.6 1.6 0 002.17.49 486 486 0 00136.2-49.69 1.6 1.6 0 00.76-1.94 411.1 411.1 0 00-84.2-341.06zm-111.1 282.3a1.6 1.6 0 01-3.12 0c-2.98-12.7-19.5-49.3-19.5-49.3a1.6 1.6 0 01.6-1.93 81.6 81.6 0 0147.5-20.1 1.6 1.6 0 011.79 1.3 151.4 151.4 0 01-27.2 68.7zm-147.2-68.7a1.6 1.6 0 011.79-1.3 81.6 81.6 0 0147.5 20.1 1.6 1.6 0 01.6 1.93s-16.5 36.6-19.5 49.3a1.6 1.6 0 01-3.12 0 151.4 151.4 0 01-27.2-68.7z"></path></svg>
+                </a>
+                <a href="#" title="Twitter/X" aria-label="Twitter" class="text-white hover:underline">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="w-6 h-6 fill-current"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8l164.9-199.9L26.8 48h145.6l100.5 132.9L389.2 48zm-24.8 373.1h39.1L151.1 88h-42l245.3 333.1z"></path></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="/../apis/js/tools.js"></script>
+    <script src="/../apis/js/page.js"></script>
+        
+</body>
+</html>
